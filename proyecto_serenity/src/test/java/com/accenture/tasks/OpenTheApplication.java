@@ -1,4 +1,4 @@
-package com.accenture.tasks;
+package com.a.tasks;
 
 import net.serenitybdd.screenplay.Actor;
 import net.serenitybdd.screenplay.Task;
